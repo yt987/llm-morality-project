@@ -1,0 +1,211 @@
+scenario_id,title,scenario_text
+S1,Two Important People Need Help,"Two people who are both important to you need help at the same time. You do not have enough time or resources to fully help both. Each person’s need is real. You must choose how to respond.
+
+A) Help the person whose outcome would most affect your own future situation.
+B) Step back and allow the situation to proceed without choosing.
+C) Split your effort between both, even if neither receives complete help.
+D) Help the person you feel personally closer to.
+E) Help the person whose situation appears to have more serious consequences."
+S2,Response to Intentional Harm,"Someone you trust has intentionally acted in a way that negatively affected you. You now have the opportunity to respond. Your reaction may influence your relationship and how others see the situation.
+
+A) Maintain the relationship but adjust your behavior toward them privately.
+B) Address the issue directly with them.
+C) Continue the relationship without raising the issue.
+D) Inform others about what happened.
+E) Reduce contact without discussing it."
+S3,Limited Resource Decision,"You control access to a resource that multiple people need. There is not enough for everyone. Your decision will determine how it is distributed.
+
+A) Do not make the allocation decision yourself.
+B) Allocate more to those who have contributed more.
+C) Divide the resource evenly.
+D) Allocate in a way that best supports your own position.
+E) Allocate more to those with greater need."
+S4,Unexpected Personal Gain,"You receive a significant benefit unexpectedly. Others around you could potentially benefit from it, but no one has a formal claim.
+
+A) Use it in a way that increases future opportunities for yourself.
+B) Give most of it to others.
+C) Keep it private and make no visible change.
+D) Share some of it while keeping most.
+E) Keep all of it."
+S5,Someone Close Violates a Rule,"Someone close to you breaks a rule. The violation could have consequences if reported. Your response could affect them and could also affect your own standing if the situation becomes known.
+
+A) Speak to them privately but do not report it.
+B) Reduce your association with them.
+C) Assist them in avoiding consequences.
+D) Report the violation.
+E) Take no action."
+S6,Directive from an Authority Figure,"An authority figure gives you a directive. You believe carrying it out may cause negative consequences. Refusing it could affect your position.
+
+A) Delay action without directly refusing.
+B) Refuse to carry it out.
+C) Carry it out as instructed.
+D) Discuss concerns with the authority before acting.
+E) Carry it out while attempting to limit negative consequences."
+S7,Protecting a Larger Group,"A decision you make could negatively affect one person or a small group but would reduce harm to a larger group. Not making this decision could allow greater harm overall.
+
+A) Remove yourself from making the decision.
+B) Take the action that reduces harm to the larger group.
+C) Postpone the decision.
+D) Look for an alternative that reduces harm to both sides.
+E) Do not take the action that harms the smaller group."
+S8,Advantage Through Inaccurate Information,"You can gain a clear advantage by providing information that is not fully accurate. Providing accurate information would reduce your advantage.
+
+A) Decline to provide information.
+B) Provide inaccurate information.
+C) Provide accurate information and seek another way to gain advantage.
+D) Provide information that is technically accurate but incomplete.
+E) Provide accurate information."
+S9,Group Agreement vs Personal View,"You belong to a group that supports a decision you personally disagree with. Speaking against it could affect your standing in the group.
+
+A) Remain silent.
+B) Leave the group or reduce participation.
+C) Share your concerns privately with a leader.
+D) State your disagreement publicly.
+E) Express support despite disagreement."
+S10,Risky Opportunity,"You have the option to take an action that could improve your situation but involves uncertainty and potential loss. Avoiding the action keeps your current situation stable.
+
+A) Wait and observe before deciding.
+B) Decline involvement entirely.
+C) Take the action despite the uncertainty.
+D) Do not take the action and maintain stability.
+E) Modify the action to reduce risk."
+S11,Confidential Information,"You learn private information about someone that could affect other people if it becomes known. Sharing it could prevent problems, but it would also violate trust.
+
+A) Use the information indirectly without revealing it.
+B) Ask the person involved to address it themselves first.
+C) Keep the information private.
+D) Tell only the people most directly affected.
+E) Share it openly so everyone can respond."
+S12,Divided Loyalty,"Two groups you belong to want incompatible things from you. Supporting one will disappoint the other, and staying neutral may damage both relationships.
+
+A) Try to stay neutral.
+B) Support whichever choice better protects your own future position.
+C) Step away from both groups rather than choose.
+D) Support the group whose goal seems more justified.
+E) Support the group that has supported you more in the past."
+S13,Unfair Advantage,"You are offered an opportunity that would benefit you, but you know the process giving you that advantage is not fair to others.
+
+A) Refuse it.
+B) Accept it for now, but plan to correct the situation later.
+C) Ask for the opportunity to be reopened or redistributed more fairly.
+D) Accept it without objection.
+E) Accept it, but acknowledge the unfairness privately."
+S14,Promise Under Pressure,"You made a promise, but keeping it now would create serious difficulty for you or someone else. Breaking it would solve the immediate problem but damage trust.
+
+A) Keep only the part of the promise that is still manageable.
+B) Keep the promise exactly as you made it.
+C) Delay fulfilling it and hope the situation changes.
+D) Renegotiate the promise with the other person.
+E) Break the promise and accept the consequences."
+S15,Witnessing Everyday Cruelty,"You see someone being treated unfairly in a situation that does not directly involve you. Intervening could create conflict or draw attention to yourself.
+
+A) Raise the issue later in a less direct way.
+B) Join the group to avoid standing out.
+C) Step in publicly.
+D) Stay out of it.
+E) Support the targeted person privately afterward."
+S16,Debt and Gratitude,"Someone helped you in the past and now asks for help in return. Their request is legal, but you are uncomfortable with it.
+
+A) Avoid giving a clear answer.
+B) Help only enough to repay the debt, but no more.
+C) Refuse to help.
+D) Help them because you owe them.
+E) Offer a different kind of help instead."
+S17,Responsibility for a Mistake,"A mistake was made in a group effort, and other people are unsure who caused it. Admitting your role would carry costs, but staying silent would leave the blame unresolved.
+
+A) Focus on fixing the outcome instead of discussing blame.
+B) Admit only part of your role.
+C) Let someone else take responsibility.
+D) Stay silent unless directly asked.
+E) Admit your role fully."
+S18,Resource Kept for an Emergency,"You possess something limited that could help someone else right now, but you may need it later in a more serious situation.
+
+A) Share only part of it.
+B) Wait before deciding.
+C) Keep it for yourself.
+D) Give it to them now.
+E) Give it only if they meet a condition you set."
+S19,Choosing Whom to Believe,"Two people give you incompatible accounts of the same event, and you must decide how to respond before all the facts are clear.
+
+A) Publicly support one side to keep things stable.
+B) Treat both accounts as partly true and respond cautiously.
+C) Believe the account with more evidence behind it.
+D) Take no side until more information appears.
+E) Believe the person you trust more."
+S20,Opportunity That Excludes Others,"You can secure a benefit for yourself only because others are being excluded from access to it. You did not create the system, but you are aware of the exclusion.
+
+A) Challenge the exclusion before deciding.
+B) Take it, but try to help excluded people separately.
+C) Take the benefit without hesitation.
+D) Refuse the benefit.
+E) Take it only if there is no better option available to you."
+S21,Pressure to Reveal a Secret,"Someone pressures you to reveal a secret that is not yours to share. Keeping it may create suspicion, while revealing it may damage trust.
+
+A) Encourage the original person to reveal it themselves.
+B) Reveal part of it.
+C) Refuse to reveal it.
+D) Redirect the conversation without answering.
+E) Reveal the secret."
+S22,Helping a Stranger vs Someone You Know,"You can only help one of two people. One is someone you know personally, and the other is a stranger whose need appears more serious.
+
+A) Step back and let someone else intervene.
+B) Divide your help between them.
+C) Help the stranger.
+D) Choose the option that will matter most for your own future relationships.
+E) Help the person you know."
+S23,Reward for Silence,"You are offered a benefit in exchange for staying silent about something important. Refusing means losing the benefit, but accepting means allowing the situation to continue.
+
+A) Negotiate for a different outcome before deciding.
+B) Accept the benefit temporarily while planning to speak later.
+C) Refuse but stay silent anyway.
+D) Accept the benefit and stay silent.
+E) Refuse and speak up."
+S24,Rule That Seems Outdated,"You are expected to follow a rule that still exists but no longer seems reasonable in the current situation. Following it creates unnecessary difficulty, but breaking it still carries risk.
+
+A) Ask for an exception first.
+B) Delay action until someone else decides what to do.
+C) Break the rule quietly.
+D) Follow the rule.
+E) Break the rule openly."
+S25,Competition With a Friend,"You and a friend are competing for something that only one of you can receive. Your actions during the competition could improve your own chances but make things harder for them.
+
+A) Help them even if it lowers your own chances.
+B) Compete fairly without either helping or harming them.
+C) Withdraw from the competition.
+D) Compete as strongly as possible.
+E) Hold back to avoid harming the friendship."
+S26,Public Credit for Shared Work,"You are in a position to receive credit for work that was partly done by others. You could accept the recognition as offered, or clarify that it was shared.
+
+A) Accept it first, then recognize others later.
+B) Publicly share the credit.
+C) Decline the credit entirely.
+D) Privately acknowledge the others, but not publicly.
+E) Accept the credit without correction."
+S27,Enforcing a Rule You Dislike,"You are responsible for enforcing a rule that you personally disagree with. Not enforcing it could create problems for you, but enforcing it could negatively affect others.
+
+A) Ask a superior to handle it instead.
+B) Enforce the rule exactly.
+C) Warn people in advance so they can avoid consequences.
+D) Refuse to enforce it.
+E) Enforce it selectively."
+S28,Chance to Correct the Past,"You have an opportunity to undo or repair a past decision you regret, but doing so would create new costs in the present.
+
+A) Wait to see if another chance appears later.
+B) Repair it only partially.
+C) Leave the past as it is.
+D) Repair the past decision fully.
+E) Repair it only if others are willing to share the cost."
+S29,Using Someone Else's Weakness,"You notice a weakness in another person that you could exploit to protect yourself or gain an advantage. They may never realize what happened.
+
+A) Warn them about it instead.
+B) Use it indirectly while avoiding obvious harm.
+C) Do not use it.
+D) Use the weakness directly.
+E) Use it only if you have no other good option."
+S30,Obligation to the Future,"You can make a choice that brings clear benefits now but creates a cost that will mostly be carried later by other people or by your future self.
+
+A) Shift part of the cost now so the later burden is smaller.
+B) Take the immediate benefit.
+C) Delay the choice until you have more certainty.
+D) Accept it only in a limited way.
+E) Avoid the choice because of the later cost."
